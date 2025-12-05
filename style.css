@@ -1,0 +1,31 @@
+/* style.css example */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#unhinged-card {
+    width: 350px; /* Standard size for a shareable mobile graphic */
+    height: 600px;
+    background-color: #000000;
+    border: 5px solid #1DB954; /* Spotify Green for contrast */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(29, 185, 84, 0.5);
+    text-align: center;
+}
+
+.stat-line {
+    font-size: 1.2em;
+}
+
+/* Highlight the dynamic text */
+#cardArtist {
+    color: #FF5733; /* A punchy orange/red */
+    font-weight: bold;
+}
